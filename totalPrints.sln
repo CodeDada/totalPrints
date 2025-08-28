@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PrintApis", "PrintApis\PrintApis.csproj", "{5C806F61-DBD3-5A1F-656B-8976B5575DFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C806F61-DBD3-5A1F-656B-8976B5575DFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C806F61-DBD3-5A1F-656B-8976B5575DFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C806F61-DBD3-5A1F-656B-8976B5575DFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C806F61-DBD3-5A1F-656B-8976B5575DFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72C56DB1-E6EF-4A80-ACB2-AF34EEAEC726}
+	EndGlobalSection
+EndGlobal

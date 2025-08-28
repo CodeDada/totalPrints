@@ -1,0 +1,12 @@
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/PrintApis
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/appsettings.Development.json
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/appsettings.json
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/PrintApis.dll
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/PrintApis.deps.json
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/PrintApis.runtimeconfig.json
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/PrintApis.pdb
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/Microsoft.AspNetCore.OpenApi.dll
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/Microsoft.OpenApi.dll
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/Swashbuckle.AspNetCore.Swagger.dll
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/deepakpandey/Projects/totalprints/totalPrints/PrintApis/bin/Debug/net7.0/publish/Swashbuckle.AspNetCore.SwaggerUI.dll
